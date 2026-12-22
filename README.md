@@ -57,6 +57,20 @@ Recorded run (2026-12-22, Python 3.12, fictional fixtures only, no live LLM; tes
 - **Replay needs an anchor.** Chain verification catches tampering, reordering, and interior deletion; tail truncation is only detectable against an externally anchored head hash/count, and the docs say so instead of pretending otherwise.
 - **Pluggable model, same gates.** An optional model interface exists, but any future generator output must pass the identical verifier and scope checks.
 
+## Retrieval eval + agent-memory oracle
+
+`retrieval_eval.py` grades the retriever instead of trusting it: ranking
+metrics (Recall@k, Precision@k, MRR, nDCG@k) over labelled queries, and
+relevance triples (query, relevant, distractor) with win/tie/loss, margins,
+an explicit failure list, and hard-negative mining (the top-ranked
+non-relevant record becomes the distractor). `memory_oracle.py` encodes the
+ConsentMemory contract a second time, from the spec, and differentially
+checks operation *sequences* against it -- stored grant claims, revoke ->
+re-grant resurrection, cross-scope reads. Measured on the test fixtures:
+triple fixture 2/2 wins (mean margin 0.728); memory audit passes all 4
+poisoning scenarios (23 steps), and a deliberately leaky memory is caught
+at the exact leaking step.
+
 ## Limits
 - Extractive answers only: no synthesis across records, no multi-hop reasoning, single best sentence per answer.
 - TF-IDF retrieval is lexical; paraphrases with no shared vocabulary will miss and cause refusals.

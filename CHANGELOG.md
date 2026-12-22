@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+- Retrieval evaluation (`retrieval_eval.py`): ranking metrics, relevance triples with margins/failures, hard-negative mining.
+- Agent-memory oracle (`memory_oracle.py`): independent spec model + differential sequence checking + poisoning scenarios.
+
 ## 0.2.0 - 2026-12-22
 - MCP-style JSON-RPC 2.0 stdio server (`mcp_server.py`, labeled subset: `initialize`, `notifications/initialized`, `ping`, `tools/list`, `tools/call`) exposing 10 typed permissioned evidence tools. Granted scopes are operator-fixed at startup; client input cannot widen them. Agent-facing contract in `docs/AGENT_GUIDE.md`; example session in `examples/mcp_requests.jsonl`.
 - Adversarial defenses: deterministic prompt-injection screen (`guard.py`, labeled heuristic), instruction-like evidence sentences excluded from answers, override directives in questions refused, fake citation tokens in evidence stripped, verifier rejects instruction-like content, and consent memory returns provenance-labeled untrusted-data envelopes with injection findings.
