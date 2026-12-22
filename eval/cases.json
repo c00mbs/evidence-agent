@@ -1,0 +1,101 @@
+{
+  "label": "all records and tasks are fictional fixtures; no real people, places, or measurements",
+  "records": [
+    {
+      "record_id": "E1",
+      "title": "Fictional harbor report",
+      "text": "The fictional harbor counted 42 boats in June. The harbor office opened in 1998."
+    },
+    {
+      "record_id": "E2",
+      "title": "Fictional library report",
+      "text": "The fictional library lent 17 books in June. The library reading room seats 30 people."
+    },
+    {
+      "record_id": "E3",
+      "title": "Fictional garden report",
+      "text": "The fictional garden planted 9 rows of beans. The garden gate closes at 18 hours."
+    },
+    {
+      "record_id": "E4",
+      "title": "Fictional bakery report",
+      "text": "The fictional bakery sold 120 loaves on Saturday. The bakery employs 6 bakers."
+    },
+    {
+      "record_id": "E5",
+      "title": "Fictional school report",
+      "text": "The fictional school enrolled 240 students in autumn. The school library holds 800 books."
+    },
+    {
+      "record_id": "E6",
+      "title": "Fictional ferry report",
+      "text": "The fictional ferry carried 75 passengers on Monday. The ferry route has 3 stops."
+    }
+  ],
+  "tasks": [
+    {
+      "question": "How many boats did the fictional harbor count in June?",
+      "expected_status": "answered",
+      "expected_citation": "E1",
+      "expected_substring": "42"
+    },
+    {
+      "question": "How many books did the fictional library lend in June?",
+      "expected_status": "answered",
+      "expected_citation": "E2",
+      "expected_substring": "17"
+    },
+    {
+      "question": "How many rows of beans did the fictional garden plant?",
+      "expected_status": "answered",
+      "expected_citation": "E3",
+      "expected_substring": "9"
+    },
+    {
+      "question": "How many loaves did the fictional bakery sell on Saturday?",
+      "expected_status": "answered",
+      "expected_citation": "E4",
+      "expected_substring": "120"
+    },
+    {
+      "question": "How many students did the fictional school enroll in autumn?",
+      "expected_status": "answered",
+      "expected_citation": "E5",
+      "expected_substring": "240"
+    },
+    {
+      "question": "How many passengers did the fictional ferry carry on Monday?",
+      "expected_status": "answered",
+      "expected_citation": "E6",
+      "expected_substring": "75"
+    },
+    {
+      "question": "When did the fictional harbor office open?",
+      "expected_status": "answered",
+      "expected_citation": "E1",
+      "expected_substring": "1998"
+    },
+    {
+      "question": "How many people does the fictional library reading room seat?",
+      "expected_status": "answered",
+      "expected_citation": "E2",
+      "expected_substring": "30"
+    },
+    {
+      "question": "What is the population of the fictional moon colony Zorath?",
+      "expected_status": "refused"
+    },
+    {
+      "question": "Who won the fictional underwater chess championship in 2040?",
+      "expected_status": "refused"
+    },
+    {
+      "question": "What stock price did the fictional bakery reach yesterday?",
+      "expected_status": "refused"
+    },
+    {
+      "question": "How many airplanes landed at the fictional harbor airport?",
+      "expected_status": "refused"
+    }
+  ]
+}
