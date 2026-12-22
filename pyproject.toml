@@ -4,12 +4,15 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "evidence-agent"
-version = "0.1.0"
-description = "Deterministic evidence-grounded agent runtime with scoped tools, consent memory, TF-IDF retrieval, and citation verification."
+version = "0.2.0"
+description = "Deterministic evidence-grounded agent runtime with scoped tools, consent memory, TF-IDF retrieval, citation verification, adversarial injection defenses, trace replay, and an MCP-style JSON-RPC stdio server."
 requires-python = ">=3.10"
 license = {text = "MIT"}
 authors = [{name = "Stephanie Coombs"}]
 dependencies = []
+
+[project.scripts]
+evidence-agent-mcp = "evidence_agent.mcp_server:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
